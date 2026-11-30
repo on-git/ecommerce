@@ -14,3 +14,11 @@ target/
 .classpath
 .project
 .settings/
+
+# Frontend
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.env.local
+.env.*.local
