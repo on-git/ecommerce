@@ -4,14 +4,15 @@
 | Katman | Seçim | Durum |
 |---|---|---|
 | Frontend | React + TypeScript | Planlandı |
-| Backend | Java + Spring Boot | Planlandı |
+| Backend | Java 21 + Spring Boot 4.2.0 | Kullanımda |
+| Backend build aracı | Maven (Maven Wrapper ile) | Kullanımda |
 | Veritabanı | SQL (öneri: PostgreSQL) | Henüz kesinleşmedi |
 
-Java sürümü ve build aracı henüz kesinleşmedi.
+Maven'ı ayrıca kurmak gerekmez; `backend/` içindeki `mvnw` / `mvnw.cmd` kullanılır.
 
-## Klasör yapısı (planlanan)
+## Klasör yapısı
 - `backend/`: Spring Boot uygulaması
-- `frontend/`: React uygulaması
+- `frontend/`: React uygulaması (henüz yok)
 - `docs/`: ortak dokümanlar
 
 ## Sonraki aşamalar
