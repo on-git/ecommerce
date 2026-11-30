@@ -1,0 +1,3 @@
+# Windows'ta satır sonu dönüşümü wrapper script'lerini bozmasın
+mvnw text eol=lf
+*.cmd text eol=crlf

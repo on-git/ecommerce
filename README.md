@@ -12,17 +12,17 @@ Migros benzeri, adım adım geliştirilen bir e-ticaret projesi.
 ## Kurulum ve çalıştırma
 
 ### Backend
-Gerekenler: JDK 21 ve Maven 3.6.3 veya üstü. Kontrol için: `java -version` ve `mvn -v`
-(`mvn -v` çıktısındaki Java sürümü de 21 veya üstü olmalı).
+Gereken: JDK 21. Kontrol için: `java -version` ve `javac -version`.
+Maven'ı ayrıca kurmana gerek yok; projedeki Maven Wrapper (`mvnw`) uygun Maven sürümünü ilk çalıştırmada indirir.
 
-İlk çalıştırmada bağımlılıklar indirileceği için internet bağlantısı gerekir.
+İlk çalıştırmada Maven ve bağımlılıklar indirileceği için internet bağlantısı gerekir.
 
-Komutlar repo kök klasöründen başlar:
+Komutlar repo kök klasöründen başlar (Git Bash, macOS, Linux). PowerShell veya CMD kullanıyorsan `./mvnw` yerine `.\mvnw.cmd` yaz.
 
 ```bash
 cd backend
-mvn test              # testleri çalıştırır
-mvn spring-boot:run   # uygulamayı 8080 portunda başlatır
+./mvnw test              # testleri çalıştırır
+./mvnw spring-boot:run   # uygulamayı 8080 portunda başlatır
 ```
 
 Uygulama çalışırken ikinci bir terminalde:
