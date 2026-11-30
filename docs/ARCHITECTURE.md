@@ -8,7 +8,8 @@
 | Frontend test aracı | Vitest (`^5.1.0`) | Kullanımda |
 | Backend | Java 21 + Spring Boot 4.2.0 | Kullanımda |
 | Backend build aracı | Maven (Maven Wrapper ile) | Kullanımda |
-| Veritabanı | SQL (öneri: PostgreSQL) | Henüz kesinleşmedi |
+| Veritabanı | PostgreSQL | Seçildi, henüz eklenmedi (#5) |
+| Veritabanı migration aracı | Flyway | Seçildi, henüz eklenmedi (#5) |
 
 Maven'ı ayrıca kurmak gerekmez; `backend/` içindeki `mvnw` / `mvnw.cmd` kullanılır.
 
