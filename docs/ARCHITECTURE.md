@@ -3,16 +3,23 @@
 ## Teknolojiler
 | Katman | Seçim | Durum |
 |---|---|---|
-| Frontend | React + TypeScript | Planlandı |
+| Frontend | React (`^19.2.0`) + TypeScript (`~6.0.3`) | Kullanımda |
+| Frontend build aracı | Vite (`^8.3.0`) | Kullanımda |
+| Frontend test aracı | Vitest (`^5.1.0`) | Kullanımda |
 | Backend | Java 21 + Spring Boot 4.2.0 | Kullanımda |
 | Backend build aracı | Maven (Maven Wrapper ile) | Kullanımda |
 | Veritabanı | SQL (öneri: PostgreSQL) | Henüz kesinleşmedi |
 
 Maven'ı ayrıca kurmak gerekmez; `backend/` içindeki `mvnw` / `mvnw.cmd` kullanılır.
 
+Frontend sürüm aralıkları `frontend/package.json` dosyasından alınmıştır.
+
+## Geliştirmede API erişimi
+Vite geliştirme sunucusu `/api` isteklerini proxy ile backend'e (`http://localhost:8080`) iletir. Production ortamındaki API yönlendirmesi henüz ayarlanmadı.
+
 ## Klasör yapısı
 - `backend/`: Spring Boot uygulaması
-- `frontend/`: React uygulaması (henüz yok)
+- `frontend/`: React uygulaması
 - `docs/`: ortak dokümanlar
 
 ## Sonraki aşamalar
