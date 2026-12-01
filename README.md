@@ -2,7 +2,7 @@
 
 Migros benzeri, adım adım geliştirilen bir e-ticaret projesi.
 
-**Durum:** Başlangıç aşaması. Backend ve frontend iskeletleri ile ürün listeleme API'si eklendi.
+**Durum:** Başlangıç aşaması. Backend ve frontend iskeletleri ile ürün listeleme API'si eklendi. Ana sayfa ürün listesini gösteriyor.
 
 ## Dokümanlar
 - [Mimari](docs/ARCHITECTURE.md)
@@ -88,7 +88,7 @@ npm install       # paketleri kurar
 npm run dev       # geliştirme sunucusunu başlatır
 ```
 
-Terminalde yazan adresi (varsayılan: `http://localhost:5173`) tarayıcıda aç. `UP` durumunu görmek için backend'in ayrı bir terminalde çalışıyor olması gerekir (yukarıdaki Backend adımları).
+Terminalde yazan adresi (varsayılan: `http://localhost:5173`) tarayıcıda aç. `UP` durumunu ve ürün listesini görmek için backend'in ayrı bir terminalde çalışıyor olması gerekir (yukarıdaki veritabanı, ortam değişkenleri ve Backend adımları). Fiyatlar Türk lirası olarak `tr-TR` biçiminde gösterilir.
 
 Geliştirme sunucusu `/api` isteklerini `http://localhost:8080` adresine iletir. Production ortamındaki API yönlendirmesi henüz ayarlanmadı.
 

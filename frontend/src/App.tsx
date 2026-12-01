@@ -1,3 +1,4 @@
+import ProductList from './ProductList'
 import { useBackendStatus, type BackendStatus } from './useBackendStatus'
 
 const messages: Record<BackendStatus, string> = {
@@ -14,6 +15,7 @@ export default function App() {
     <main>
       <h1>ecommerce</h1>
       <p role={status === 'error' ? 'alert' : 'status'}>{messages[status]}</p>
+      <ProductList />
     </main>
   )
 }
