@@ -2,8 +2,11 @@ import { render, screen } from '@testing-library/react'
 import { describe, expect, it, vi } from 'vitest'
 import App from './App'
 
-function stubFetch(implementation: () => Promise<Response>) {
-  const fetchMock = vi.fn(implementation)
+// Bu dosya backend durumunu test eder; ürün isteği sonuçlanmadan bekler.
+function stubFetch(healthImplementation: () => Promise<Response>) {
+  const fetchMock = vi.fn((url: string) =>
+    url === '/api/health' ? healthImplementation() : new Promise<Response>(() => {}),
+  )
   vi.stubGlobal('fetch', fetchMock)
   return fetchMock
 }
@@ -15,7 +18,7 @@ describe('App', () => {
 
     render(<App />)
 
-    expect(screen.getByRole('status')).toHaveTextContent('kontrol ediliyor')
+    expect(screen.getByText(/kontrol ediliyor/)).toBeInTheDocument()
   })
 
   it('backend UP dönünce durumu gösterir', async () => {

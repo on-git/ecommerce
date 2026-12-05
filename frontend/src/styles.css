@@ -1,0 +1,46 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #1f2933;
+  background: #ffffff;
+}
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.product-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.product-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #d9e2ec;
+}
+
+/* Uzun ürün adı alt satıra geçer; satır ekrandan taşmaz. */
+.product-name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Fiyat bölünmez. */
+.product-price {
+  flex-shrink: 0;
+  white-space: nowrap;
+  font-weight: 600;
+}
