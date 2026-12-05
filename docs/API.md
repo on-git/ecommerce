@@ -56,3 +56,33 @@ Alanlar, `GET /api/products` içindeki ürün alanlarıyla aynıdır.
 | Ürün var | `200 OK` ve ürün |
 | Ürün yok | `404 Not Found`, gövde yok |
 | `id` sayı değil (örneğin `/api/products/abc`) | Özel bir kod yok; Spring'in varsayılan hata cevabı döner (beklenen: `400 Bad Request`) |
+
+### POST /api/products
+Yeni ürün ekler. Kimlik doğrulama yoktur. İlgili task: #11
+
+İstek: `Content-Type: application/json`
+
+```json
+{ "name": "Peynir", "price": 99.90 }
+```
+
+| Alan | JSON tipi | Kural |
+|---|---|---|
+| `name` | string | Zorunlu; boş veya yalnızca boşluk olamaz; en fazla 200 karakter |
+| `price` | number | Zorunlu; 0 veya büyük; en fazla iki ondalık basamak; tam kısım en fazla 8 basamak (en büyük değer `99999999.99`) |
+
+`id` istekte gönderilmez; veritabanı belirler.
+
+Başarılı cevap: `201 Created`. `Location` başlığı yeni ürünün adresini içerir (örneğin `http://localhost:8080/api/products/4`). Gövde, oluşan üründür:
+
+```json
+{ "id": 4, "name": "Peynir", "price": 99.90 }
+```
+
+| Durum | Cevap |
+|---|---|
+| Geçerli istek | `201 Created`, `Location` başlığı ve ürün |
+| Kurallardan biri ihlal edilmiş (boş/uzun `name`, eksik/negatif/çok basamaklı `price`) | `400 Bad Request`; veritabanına satır eklenmez |
+| Bozuk JSON veya `price` için sayı olmayan değer | `400 Bad Request` |
+
+Hata cevabının gövdesi için özel bir format yoktur; Spring'in varsayılan hata cevabı döner. Hangi alanın hatalı olduğu cevapta ayrıca belirtilmez.
