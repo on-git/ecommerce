@@ -65,6 +65,21 @@ class ProductApiTest {
     }
 
     @Test
+    void returnsSingleProductById() throws Exception {
+        mockMvc.perform(get("/api/products/2"))
+                .andExpect(status().isOk())
+                .andExpect(content().json("""
+                        {"id": 2, "name": "Ekmek", "price": 15.00}
+                        """, JsonCompareMode.STRICT));
+    }
+
+    @Test
+    void returnsNotFoundForUnknownProductId() throws Exception {
+        mockMvc.perform(get("/api/products/999999"))
+                .andExpect(status().isNotFound());
+    }
+
+    @Test
     void runningMigrationsAgainDoesNothing() {
         assertThat(flyway.migrate().migrationsExecuted).isZero();
     }
