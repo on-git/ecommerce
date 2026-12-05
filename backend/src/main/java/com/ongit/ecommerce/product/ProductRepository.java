@@ -1,5 +1,6 @@
 package com.ongit.ecommerce.product;
 
+import java.math.BigDecimal;
 import java.util.List;
 import java.util.Optional;
 
@@ -19,6 +20,15 @@ public class ProductRepository {
         return jdbcClient.sql("SELECT id, name, price FROM products ORDER BY id")
                 .query(Product.class)
                 .list();
+    }
+
+    public Product create(String name, BigDecimal price) {
+        // RETURNING: eklenen satırı (id dahil) aynı sorguda geri alır.
+        return jdbcClient.sql("INSERT INTO products (name, price) VALUES (?, ?) RETURNING id, name, price")
+                .param(name)
+                .param(price)
+                .query(Product.class)
+                .single();
     }
 
     public Optional<Product> findById(long id) {
