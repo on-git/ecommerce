@@ -7,7 +7,8 @@
 | [#5](https://github.com/on-git/ecommerce/issues/5) | Veritabanı bağlantısı ve ürün listeleme API'si | Backend | Tamamlandı ([PR #6](https://github.com/on-git/ecommerce/pull/6)) |
 | [#7](https://github.com/on-git/ecommerce/issues/7) | Frontend'de ürün listesini gösterme | Frontend | Tamamlandı ([PR #8](https://github.com/on-git/ecommerce/pull/8)) |
 | [#9](https://github.com/on-git/ecommerce/issues/9) | Backend: tek ürünü id ile getirme (`GET /api/products/{id}`) ve ürün yoksa 404 | Backend | Tamamlandı ([PR #10](https://github.com/on-git/ecommerce/pull/10)) |
-| [#11](https://github.com/on-git/ecommerce/issues/11) | Backend: ürün ekleme (`POST /api/products`) ve girdi doğrulama | Backend | Sırada |
+| [#11](https://github.com/on-git/ecommerce/issues/11) | Backend: ürün ekleme (`POST /api/products`) ve girdi doğrulama | Backend | Tamamlandı ([PR #12](https://github.com/on-git/ecommerce/pull/12)) |
+| Henüz açılmadı | Frontend: ürün ekleme formu | Frontend | Sırada |
 
 ## Son gelişmeler
 - 2026-11-29: Ortak dokümanlar oluşturuldu ve #1 açıldı.
@@ -21,3 +22,4 @@
 - 2026-12-05: Tek ürünü id ile getiren backend endpoint'i için #9 açıldı.
 - 2026-12-05: PR #10 merge edildi, #9 tamamlandı. Sıradaki task ürün ekleme endpoint'i ve girdi doğrulaması olarak belirlendi.
 - 2026-12-05: Ürün ekleme ve girdi doğrulama için #11 açıldı.
+- 2026-12-05: PR #12 merge edildi, #11 tamamlandı. Sıradaki task frontend'de ürün ekleme formu olarak belirlendi.
