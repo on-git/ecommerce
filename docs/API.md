@@ -37,3 +37,22 @@ Cevap: `200 OK`
 ```json
 []
 ```
+
+### GET /api/products/{id}
+Tek bir ürünü `id` ile döner. Kimlik doğrulama, istek gövdesi ve sorgu parametresi yoktur. İlgili task: #9
+
+Örnek: `GET /api/products/2`
+
+Cevap: `200 OK`
+
+```json
+{ "id": 2, "name": "Ekmek", "price": 15.00 }
+```
+
+Alanlar, `GET /api/products` içindeki ürün alanlarıyla aynıdır.
+
+| Durum | Cevap |
+|---|---|
+| Ürün var | `200 OK` ve ürün |
+| Ürün yok | `404 Not Found`, gövde yok |
+| `id` sayı değil (örneğin `/api/products/abc`) | Özel bir kod yok; Spring'in varsayılan hata cevabı döner (beklenen: `400 Bad Request`) |
