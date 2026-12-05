@@ -6,7 +6,7 @@
 | [#3](https://github.com/on-git/ecommerce/issues/3) | React + TypeScript iskeleti ve backend health durumunu gösterme | Frontend | Tamamlandı ([PR #4](https://github.com/on-git/ecommerce/pull/4)) |
 | [#5](https://github.com/on-git/ecommerce/issues/5) | Veritabanı bağlantısı ve ürün listeleme API'si | Backend | Tamamlandı ([PR #6](https://github.com/on-git/ecommerce/pull/6)) |
 | [#7](https://github.com/on-git/ecommerce/issues/7) | Frontend'de ürün listesini gösterme | Frontend | Tamamlandı ([PR #8](https://github.com/on-git/ecommerce/pull/8)) |
-| Henüz açılmadı | Backend: tek ürünü id ile getirme (`GET /api/products/{id}`) ve ürün yoksa 404 | Backend | Sırada |
+| [#9](https://github.com/on-git/ecommerce/issues/9) | Backend: tek ürünü id ile getirme (`GET /api/products/{id}`) ve ürün yoksa 404 | Backend | Sırada |
 
 ## Son gelişmeler
 - 2026-11-29: Ortak dokümanlar oluşturuldu ve #1 açıldı.
@@ -17,3 +17,4 @@
 - 2026-12-01: PR #6 merge edildi, #5 tamamlandı. Sıradaki task frontend'de ürün listesi olarak belirlendi.
 - 2026-12-01: Frontend ürün listesi için #7 açıldı.
 - 2026-12-05: PR #8 merge edildi, #7 tamamlandı. Sıradaki task, küçük tutulmak üzere tek ürünü id ile getiren backend endpoint'i olarak belirlendi.
+- 2026-12-05: Tek ürünü id ile getiren backend endpoint'i için #9 açıldı.
